@@ -192,7 +192,7 @@ export default function LabCompanion({ theme = 'dark' }) {
   // Live Gemini 3.8 Flash API Handler
   const fetchAIAssistantResponse = async (userQuery, conversationHistory) => {
     try {
-      const API_KEY = "AQ.Ab8RN6KuAxFSkS47-sM91VP5X3iWm4qobqK-Ckr3mY4ziQ_p1Q";
+      const API_KEY = "";
 
       const contents = conversationHistory.map((msg) => ({
         role: msg.sender === 'user' ? 'user' : 'model',
